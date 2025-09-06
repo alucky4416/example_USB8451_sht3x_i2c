@@ -1,0 +1,3 @@
+# example_USB8451_sht3x_i2c
+
+USB8451を使ってSHT31(I2C)から温度・湿度を取得するLabVIEWサンプル
